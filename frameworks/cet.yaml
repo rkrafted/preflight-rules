@@ -8,6 +8,14 @@ detect:
 sources:
   - {kind: github_release, url: "https://github.com/maximegmd/CyberEngineTweaks/releases"}
 releases:
+  - version: "1.39.0"   # added by the release watcher: set the game window, verify, then make it stable
+    date: 2026-12-10
+    channel: rc
+    sha256:
+      bin/x64/plugins/cyber_engine_tweaks.asi: a74c9bc2a06200427ffcfd124a33261ef0b7b51ad7bde6913f231986b7e564a2
+    asset: {url: "https://github.com/maximegmd/CyberEngineTweaks/releases/download/v1.39.0/cet_1_39_0.zip", sha256: 8b7e7b6c2524c17eb4feddfe7a5af48f76fd153b1a7a2fe7a0aca77cf74e2445}
+    evidence:
+      - {kind: release_note, url: "https://github.com/maximegmd/CyberEngineTweaks/releases/tag/v1.39.0"}
   - version: "1.38.1"
     date: 2026-10-26
     game: {min: "2.5", max: "2.5"}
