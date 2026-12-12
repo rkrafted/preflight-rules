@@ -8,6 +8,56 @@ detect:
 sources:
   - {kind: github_release, url: "https://github.com/psiberx/cp2077-tweak-xl/releases"}
 releases:
+  - version: "1.13.0-beta.2"   # added by the release watcher: set the game window, verify, then make it stable
+    date: 2026-12-11
+    channel: preview
+    sha256:
+      red4ext/plugins/TweakXL/TweakXL.dll: 22c16a9fb25387d02b04836729dad6b6d65fd6feac8022d1ca859511805ca426
+      red4ext/plugins/TweakXL/Data/ExtraFlats.dat: 7143fe962beb17c84851f6cb64e29fdc52323a41925465005a8bab22bff8a198
+      red4ext/plugins/TweakXL/Data/InheritanceMap.dat: dfc376014bfb3accc72e757f35bd3c78ed2052d8b876fcbd730127746f114c18
+    asset: {url: "https://github.com/psiberx/cp2077-tweak-xl/releases/download/v1.13.0-beta.2/TweakXL-1.13.0.zip", sha256: 38f5706fad192d8dcc368b7a78f1f0abb8e5f848ed31cea9313d118ff92947be}
+    evidence:
+      - {kind: release_note, url: "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.13.0-beta.2"}
+  - version: "1.13.0-beta.1"   # added by the release watcher: set the game window, verify, then make it stable
+    date: 2026-12-10
+    channel: preview
+    sha256:
+      red4ext/plugins/TweakXL/TweakXL.dll: 504537318775ffd6fd71bb07b619323da2f20664ea0f5ee4a0113844c73a2f16
+      red4ext/plugins/TweakXL/Data/ExtraFlats.dat: 7143fe962beb17c84851f6cb64e29fdc52323a41925465005a8bab22bff8a198
+      red4ext/plugins/TweakXL/Data/InheritanceMap.dat: dfc376014bfb3accc72e757f35bd3c78ed2052d8b876fcbd730127746f114c18
+    asset: {url: "https://github.com/psiberx/cp2077-tweak-xl/releases/download/v1.13.0-beta.1/TweakXL-1.13.0.zip", sha256: b2d1820037dc5f8e9fd8fb346f08ebe7fa163ab56b5318a68d9b57bb2c779224}
+    evidence:
+      - {kind: release_note, url: "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.13.0-beta.1"}
+  - version: "1.12.2"   # added by the release watcher: set the game window, verify, then make it stable
+    date: 2026-11-13
+    channel: rc
+    sha256:
+      red4ext/plugins/TweakXL/TweakXL.dll: f313e8b21a3617211710189f28bf28f6c18c4a6474ca9ba6f361cf06c08c6bea
+      red4ext/plugins/TweakXL/Data/ExtraFlats.dat: 7143fe962beb17c84851f6cb64e29fdc52323a41925465005a8bab22bff8a198
+      red4ext/plugins/TweakXL/Data/InheritanceMap.dat: dfc376014bfb3accc72e757f35bd3c78ed2052d8b876fcbd730127746f114c18
+    asset: {url: "https://github.com/psiberx/cp2077-tweak-xl/releases/download/v1.12.2/TweakXL-1.12.2.zip", sha256: b416a3d063823b347e933c30f7acafb1539813e9a36cce89d282f3b649705128}
+    evidence:
+      - {kind: release_note, url: "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.12.2"}
+  - version: "1.12.1"   # added by the release watcher: set the game window, verify, then make it stable
+    date: 2026-11-12
+    channel: rc
+    sha256:
+      red4ext/plugins/TweakXL/TweakXL.dll: 1afdfaadd5356d65024bc176a3e4209dea4be74f1da76774fc1f4083be8cb269
+      red4ext/plugins/TweakXL/Data/ExtraFlats.dat: 7143fe962beb17c84851f6cb64e29fdc52323a41925465005a8bab22bff8a198
+      red4ext/plugins/TweakXL/Data/InheritanceMap.dat: dfc376014bfb3accc72e757f35bd3c78ed2052d8b876fcbd730127746f114c18
+    asset: {url: "https://github.com/psiberx/cp2077-tweak-xl/releases/download/v1.12.1/TweakXL-1.12.1.zip", sha256: 88bf15e2fb0afcaf9e7023014390c4efd988c6e0255f70f13d116936c3166979}
+    evidence:
+      - {kind: release_note, url: "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.12.1"}
+  - version: "1.12.1-rc.1"   # added by the release watcher: set the game window, verify, then make it stable
+    date: 2026-11-10
+    channel: preview
+    sha256:
+      red4ext/plugins/TweakXL/TweakXL.dll: 4a8ec27e91442a50395d081b16ba27496cafb9a5c91bcc87ce67d072acb0eaa3
+      red4ext/plugins/TweakXL/Data/ExtraFlats.dat: 7143fe962beb17c84851f6cb64e29fdc52323a41925465005a8bab22bff8a198
+      red4ext/plugins/TweakXL/Data/InheritanceMap.dat: dfc376014bfb3accc72e757f35bd3c78ed2052d8b876fcbd730127746f114c18
+    asset: {url: "https://github.com/psiberx/cp2077-tweak-xl/releases/download/v1.12.1-rc.1/TweakXL-1.12.1.zip", sha256: 65f898825af91e819fb56223aec02b7f916bc793372a77e3e06ef859f4eae42f}
+    evidence:
+      - {kind: release_note, url: "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.12.1-rc.1"}
   - version: "1.12.0"
     date: 2026-10-25
     game: {min: "2.5"}
