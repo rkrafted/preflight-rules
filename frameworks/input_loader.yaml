@@ -8,6 +8,15 @@ detect:
 sources:
   - {kind: github_release, url: "https://github.com/jackhumbert/cyberpunk2077-input-loader/releases"}
 releases:
+  - version: "0.2.7"   # added by the release watcher: set the game window, verify, then make it stable
+    date: 2026-12-14
+    channel: rc
+    sha256:
+      red4ext/plugins/input_loader/inputUserMappings.xml: 68c8d86ce1f48c06e48da44d53b4fad8b7552dcb275ea640380303b76b037e87
+      red4ext/plugins/input_loader/input_loader.dll: a638cca299360ecf297a364b5261baf6d1ce2ac2964630c10214ea4c2b0b56e9
+    asset: {url: "https://github.com/jackhumbert/cyberpunk2077-input-loader/releases/download/v0.2.7/input_loader_v0.2.7.zip", sha256: 7a0b1a6288c19ccd01d6bf7cb5c3928964f70e9bc4eae5b978c70011f549ff63}
+    evidence:
+      - {kind: release_note, url: "https://github.com/jackhumbert/cyberpunk2077-input-loader/releases/tag/v0.2.7"}
   - version: "0.2.6"
     date: 2026-10-26
     game: {min: "2.5"}
